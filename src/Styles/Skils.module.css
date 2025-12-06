@@ -1,0 +1,233 @@
+.skillsContent {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  margin-top: 150px;
+  gap: 50px;
+  padding: 0 20px;
+}
+
+.skillsImage {
+  flex: 1;
+  min-width: 250px;
+  display: flex;
+  justify-content: center;
+}
+
+.skillsImage img {
+  border-radius: 20px;
+  max-width: 100%;
+  height: auto;
+  width: 500px;
+}
+
+.skillsText {
+  flex: 1;
+  max-width: 600px;
+  font-size: 18px;
+  color: #343a40;
+  min-width: 250px;
+}
+
+.skillsText h3 {
+  font-size: 28px;
+  margin-top: 40px;
+  color: #212529;
+}
+
+.skillsText p {
+  font-size: 20px;
+  color: #868e96;
+  margin-bottom: 30px;
+  line-height: 1.6;
+  font-family: 'Roboto', sans-serif;
+}
+
+/* Icon Layout */
+.skillsIcons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  gap: 40px;
+  margin-top: 10px;
+}
+
+.iconBox {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #868e96;
+  font-size: 60px;
+  transition: color 0.3s ease-in-out, transform 0.3s ease-in-out;
+  cursor: pointer;
+}
+
+.iconBox span {
+  font-size: 14px;
+  color: #495057;
+  font-family: 'Poppins', sans-serif;
+  margin-top: 8px;
+  font-weight: 500;
+}
+
+.iconBox:hover {
+  color: #55198b;
+  transform: translateY(-8px);
+}
+
+/* Tablet: 768px - 900px */
+@media (max-width: 900px) {
+  .skillsContent {
+    flex-direction: column;
+    gap: 40px;
+    margin-top: 80px;
+  }
+
+  .skillsImage img {
+    width: 380px;
+  }
+
+  .skillsText {
+    max-width: 100%;
+    padding: 0 16px;
+  }
+
+  .skillsText h3 {
+    font-size: 24px;
+  }
+
+  .skillsText p {
+    font-size: 18px;
+  }
+
+  .skillsIcons {
+    gap: 32px;
+    justify-content: center;
+  }
+
+  .iconBox {
+    font-size: 52px;
+  }
+
+  .iconBox span {
+    font-size: 13px;
+  }
+}
+
+/* Small Tablet: 600px - 767px */
+@media (max-width: 767px) {
+  .skillsContent {
+    gap: 30px;
+    margin-top: 60px;
+  }
+
+  .skillsImage img {
+    width: 300px;
+  }
+
+  .skillsText {
+    padding: 0 12px;
+  }
+
+  .skillsText h3 {
+    font-size: 22px;
+    margin-top: 30px;
+  }
+
+  .skillsText p {
+    font-size: 16px;
+  }
+
+  .skillsIcons {
+    gap: 28px;
+  }
+
+  .iconBox {
+    font-size: 48px;
+  }
+
+  .iconBox span {
+    font-size: 12px;
+  }
+}
+
+/* Mobile: 480px - 599px */
+@media (max-width: 599px) {
+  .skillsContent {
+    padding: 0 12px;
+    gap: 25px;
+    margin-top: 50px;
+  }
+
+  .skillsImage img {
+    width: 240px;
+  }
+
+  .skillsText {
+    padding: 0;
+    font-size: 16px;
+  }
+
+  .skillsText h3 {
+    font-size: 20px;
+    margin-top: 25px;
+  }
+
+  .skillsText p {
+    font-size: 15px;
+    margin-bottom: 20px;
+  }
+
+  .skillsIcons {
+    gap: 20px;
+    justify-content: center;
+  }
+
+  .iconBox {
+    font-size: 40px;
+  }
+
+  .iconBox span {
+    font-size: 11px;
+  }
+}
+
+/* Small Mobile: < 480px */
+@media (max-width: 480px) {
+  .skillsContent {
+    padding: 0 10px;
+    gap: 20px;
+    margin-top: 40px;
+  }
+
+  .skillsImage img {
+    width: 200px;
+  }
+
+  .skillsText {
+    font-size: 15px;
+  }
+
+  .skillsText h3 {
+    font-size: 18px;
+    margin-top: 20px;
+  }
+
+  .skillsText p {
+    font-size: 14px;
+    margin-bottom: 15px;
+  }
+
+  .skillsIcons {
+    gap: 16px;
+  }
+
+  .iconBox {
+    font-size: 36px;
+  }
+
+  .iconBox span {
+    font-size: 10px;
+  }
+}
