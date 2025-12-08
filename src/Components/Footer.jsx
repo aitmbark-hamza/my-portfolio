@@ -46,7 +46,7 @@ function Footer() {
       </div>
 
       <footer className={styles.footer}>
-        <h1>Made with ❤ by Hamza Ait Mbark</h1>
+        <h1>Made with ❤️ by Hamza Ait Mbark</h1>
       <h2> Theme by <a href="https://github.com/aitmbark-hamza">Hamza Ait Mbark</a> </h2>
       </footer>
     </section>
